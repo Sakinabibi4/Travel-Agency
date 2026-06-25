@@ -219,3 +219,130 @@ footer {
     letter-spacing: 0.5px;
     margin-top: 40px;
 }
+
+/* ===== RESPONSIVE - Tablet (768px tak) ===== */
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 1.3em;
+        height: auto;
+        padding: 12px 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 150px 15px;
+    }
+
+    .hero h2 {
+        font-size: 1.8em;
+    }
+
+    .hero p {
+        font-size: 1em;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+    }
+
+    .service-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Tours-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .Tour-card {
+        width: 100%;
+    }
+
+    .dropdown-menu {
+        left: auto;
+        right: 0;
+    }
+}
+
+/* ===== RESPONSIVE - Mobile (480px tak) ===== */
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 1.1em;
+        padding: 10px 8px;
+    }
+
+    nav {
+        gap: 8px;
+        padding: 8px;
+        font-size: 0.9em;
+    }
+
+    .hero {
+        padding: 80px 12px;
+    }
+
+    .hero h2 {
+        font-size: 1.4em;
+    }
+
+    .hero p {
+        font-size: 0.95em;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 15px;
+    }
+
+    .service-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Tours-container {
+        grid-template-columns: 1fr;
+    }
+
+    .Tour-card {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .Tour-card img {
+        height: auto;
+    }
+
+    #Plans1,
+    #Tours1 {
+        padding: 30px 10px;
+        margin-top: 20px;
+        border-radius: 10px;
+    }
+
+    #Contact1 {
+        padding: 20px 12px;
+        font-size: 0.95em;
+    }
+
+    .Contact-card h2 {
+        font-size: 1.3em;
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 12px;
+    }
+}
